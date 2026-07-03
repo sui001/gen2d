@@ -1,10 +1,10 @@
-# gen2d — sound-reactive city generator
+# gen2d — real time sensor driven output for pen plotter (axidrawv3)
 
-A city that listens to sound as it draws itself.
+phase 1: A machine that listens to the local environment then draws the city it imagines.
 
-Streets grow outward from the centre of an A3 page. A sharp sound — a clap, a word, a motor spike — causes a road to fork. Quiet, ambient sound lets it curve gently. Buildings appear along the kerbs as the city fills in, avoiding roads, clustering at junctions, respecting each other's footprints. The result is plotted on an AxiDraw pen plotter as a continuous sequence of pen strokes.
+city gen : Streets grow outward from the centre of an A3 page. A sharp sound — a clap, a word, a motor spike — causes a road to fork. Quiet, ambient sound lets it curve gently. Buildings appear along the kerbs as the city fills in, avoiding roads, clustering at junctions, respecting each other's footprints. The result is plotted on an AxiDraw pen plotter as a continuous sequence of pen strokes.
 
-The aesthetic follows watabou's city generators: organic double-line streets that radiate outward at irregular angles, irregular building polygons that fit the gap between kerbs, a hierarchy of boulevards down to alleyways. No grid. No repetition.
+The aesthetic follows watabou's city generators: https://watabou.github.io/ organic double-line streets that radiate outward at irregular angles, irregular building polygons that fit the gap between kerbs, a hierarchy of boulevards down to alleyways. No grid. No repetition.
 
 ---
 
